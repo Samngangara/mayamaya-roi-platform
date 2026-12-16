@@ -1,0 +1,27 @@
+# Security and API credentials
+.env
+.env.*
+!.env.example
+
+# Python backend
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Frontend
+node_modules/
+dist/
+
+# Backup files
+*-backup-*
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
+# Backup files
+*.bak
